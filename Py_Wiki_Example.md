@@ -1,5 +1,7 @@
 ## From Billy Budd, public domain
 
+You can go back to the [[Home]] page of this wiki
+
 His **duty** he always faithfully _did_; but **duty** is
 sometimes a dry **obligation**, and he was for _irrigating_ its aridity,
 whensoever possible, with a fertilizing decoction of strong waters. For
